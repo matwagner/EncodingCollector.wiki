@@ -8,8 +8,8 @@ The boldface name is the preferred MIME name or an assigned name which should be
 
   3. Description  
 The description column of the character set contains a number of informations.  
-  * First of all the **year** of the first appearance (publication year). Actually, most of the character sets have their registration year at an authority assigned.  
-  * The **description** from EncodingCollector  
+    * First of all the **year** of the first appearance (publication year). Actually, most of the character sets have their registration year at an authority assigned.  
+    * The **description** from EncodingCollector  
     * The **IANA** source text
     * The **IBMCP** aka IBM code page description for each code page number
     * The **IBMCCS** aka IBM coded character set description for each coded character set number
