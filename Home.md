@@ -4,6 +4,8 @@ EncodingCollector gathers code page, encoding, character set information from di
 
 The only purpose of this project is to get rid of the code page, encoding, character set stuff introduced in the sixties. This is a nerving concept. Use Unicode for your own projects! For this reason the GNU libiconv converter functions are incorporated in the XML database by name.
 
+To really get rid of the code page, encoding and character set stuff the operating systems shouldn't use character sets like "EUC-JP" or "Windows-1252" any longer. They should switch to Unicode character sets. But this requires either a migration path or the parallel use of two character sets to deal with existing files.
+
 The alternatives of Unicode are:
 
   * UTF-8  
