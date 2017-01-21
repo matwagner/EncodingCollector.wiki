@@ -1,5 +1,3 @@
-# How does the EncodingCollector work?
-
 The EncodingCollector gathers information from different data sources, parses them and creates a single XML character set database file. To do this, the EncodingCollector requires a little help which is located in a number of CSV files, that have to be edited manually.
 
 The data sources in order of processing are:
@@ -26,7 +24,7 @@ The help files are:
    Assignment of the first alias of a data source to a character set. Additonally, meta information that is attached to the character set.
 
 2. `Exclusion.csv`  
-   Unfortunately, the aliases provided by the data source are not uniquely assigned to a character set. In this file one can excluded certain aliases from certain character sets.
+   Unfortunately, the aliases provided by the data source are not uniquely assigned to a character set. In this file one can exclude certain aliases from certain character sets.
 
 3. `Alias.csv`  
    With this file one can add more aliases to a character set.
@@ -51,13 +49,13 @@ The result of the EncodingCollector is a single XML file named `CharacterSetData
 4. `Reference`  
    The reference is a bibliographic entry.
 
-The resulting XML character set database can be further processed using XSLT. There currently 3 XSL style sheet that produce output for different purposes:
+The resulting XML character set database can be further processed using XSLT. There are currently 3 XSL style sheets that produce output for different purposes:
 
 1. `CharacterSetDatabase2Html.xsl`  
    Transforms the XML character set database into HTML for browsing.
 
 2. `CharacterSetDatabase2Csv.xsl`  
-   Transforms the XML character set database into CSV in a denormalized way. The starting point is a realtion of an alias with all alias and character set information in separate columns. This format is suitable for filtering certain aspects.
+   Transforms the XML character set database into CSV in a denormalized way. The starting point is a relation of an alias with all alias and character set information in separate columns. This format is suitable for filtering certain aspects.
 
 3. `CharacterSetDatabase2Db.xsl`  
    Transforms the XML character set database into XML suitable for database import.
