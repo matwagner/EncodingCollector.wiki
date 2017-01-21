@@ -1,8 +1,8 @@
 Welcome to the EncodingCollector wiki!
 
-EncodingCollector gathers code page, encoding, character set information from different data sources in order to create an XML database of character sets.
+EncodingCollector gathers code page, encoding, character set information from different data sources in order to create an XML database of character sets. This XML database can be used for processing by a machine, for example by using XSL transformations. A HTML, CSV and a version for database import are part of this project.
 
-The only purpose of this project is to get rid of the code page, encoding, character set stuff introduced in the sixties. This is a nerving concept. Use Unicode for your own projects!
+The only purpose of this project is to get rid of the code page, encoding, character set stuff introduced in the sixties. This is a nerving concept. Use Unicode for your own projects! For this reason the GNU libiconv converter functions are incorporated in the XML database by name.
 
 The alternatives of Unicode are:
 
