@@ -10,52 +10,52 @@ The alternatives of Unicode are:
     Full Unicode range space-preserving transformation format but complicated processing with 1 to 7 bytes. Either with or without byte-order-mark (BOM).
 
   * UTF-16  
-    Full Unicode range more space-consuming than UTF-8 but easier processing for there is only one surrogate. Assumed to be in platform endian byte order with 2 or 4 bytes. No byte-order-mark assumed.
+    Full Unicode range more space-consuming than UTF-8 transformation format but easier processing for there is only one surrogate. Assumed to be in platform endian byte order with 2 or 4 bytes. No byte-order-mark assumed.
 
   * UTF-16BE  
-    Full Unicode range more space-consuming than UTF-8 but easier processing for there is only one surrogate. Fixed to be in big endian byte order (high byte first) with 2 or 4 bytes. Byte-order-mark assumed.
+    Full Unicode range more space-consuming than UTF-8 transformation format but easier processing for there is only one surrogate. Fixed to be in big endian byte order (high byte first) with 2 or 4 bytes. Byte-order-mark assumed.
 
   * UTF-16LE  
-    Full Unicode range more space-consuming than UTF-8 but easier processing for there is only one surrogate. Fixed to be in little endian byte order (low byte first) with 2 or 4 bytes. Byte-order-mark assumed.
+    Full Unicode range more space-consuming than UTF-8 transformation format but easier processing for there is only one surrogate. Fixed to be in little endian byte order (low byte first) with 2 or 4 bytes. Byte-order-mark assumed.
 
   * UTF-16_OppositeEndian  
-    Full Unicode range more space-consuming than UTF-8 but easier processing for there is only one surrogate. Assumed to be in opposite endian byte order from the platform endianness with 2 or 4 bytes. Either with or without byte-order-mark.
+    Full Unicode range more space-consuming than UTF-8 transformation format but easier processing for there is only one surrogate. Assumed to be in opposite endian byte order from the platform endianness with 2 or 4 bytes. Either with or without byte-order-mark.
 
   * UTF-32  
-    Full Unicode range space-wasting but easiest processing. Assumed to be in platform endian byte order with exactly 4 bytes. Either with or without byte-order-mark.
+    Full Unicode range space-wasting transformation format but easiest processing. Assumed to be in platform endian byte order with exactly 4 bytes. Either with or without byte-order-mark.
 
   * UTF-32BE  
-    Full Unicode range space-wasting but easiest processing. Fixed to be in big endian byte order (highest significant byte first) with exactly 4 bytes. Byte-order-mark assumed.
+    Full Unicode range space-wasting transformation format but easiest processing. Fixed to be in big endian byte order (highest significant byte first) with exactly 4 bytes. Byte-order-mark assumed.
 
   * UTF-32LE  
-    Full Unicode range space-wasting but easiest processing. Fixed to be in little endian byte order (lowest significant byte first) with exactly 4 bytes. Byte-order-mark assumed.
+    Full Unicode range space-wasting transformation format but easiest processing. Fixed to be in little endian byte order (lowest significant byte first) with exactly 4 bytes. Byte-order-mark assumed.
 
   * UTF-32_OppositeEndian  
-    Full Unicode range space-wasting but easiest processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 4 bytes. Either with or without byte-order-mark.
+    Full Unicode range space-wasting transformation format but easiest processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 4 bytes. Either with or without byte-order-mark.
 
   * UCS-2  
-     Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 but easier processing. Assumed to be in platform endian byte order with exactly 2 bytes. No byte-order-mark assumed.
+     Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 coded character set but easier processing. Assumed to be in platform endian byte order with exactly 2 bytes. No byte-order-mark assumed.
 
   * UCS-2BE  
-    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 but easier processing. Fixed to be in big endian byte order (high byte first) with exactly 2 bytes. Byte-order-mark assumed.
+    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 coded character set but easier processing. Fixed to be in big endian byte order (high byte first) with exactly 2 bytes. Byte-order-mark assumed.
 
   * UCS-2LE  
-    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 but easier processing. Fixed to be in little endian byte order (low byte first) with exactly 2 bytes. Byte-order-mark assumed.
+    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 coded character set but easier processing. Fixed to be in little endian byte order (low byte first) with exactly 2 bytes. Byte-order-mark assumed.
 
   * UCS-2_OppositeEndian  
-    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 but easier processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 2 bytes. Either with or without byte-order-mark.
+    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 coded character set but easier processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 2 bytes. Either with or without byte-order-mark.
 
   * UCS-4  
-    Full Unicode range space-wasting but easiest processing identical to UTF-32. Assumed to be in platform endian byte order with exactly 4 bytes. Either with or without byte-order-mark.
+    Full Unicode range space-wasting coded character set but easiest processing identical to UTF-32. Assumed to be in platform endian byte order with exactly 4 bytes. Either with or without byte-order-mark.
 
   * UCS-4BE  
-    Full Unicode range space-wasting but easiest processing identical to UTF-32BE. Fixed to be in big endian byte order (highest significant byte first) with exactly 4 bytes. Byte-order-mark assumed.
+    Full Unicode range space-wasting coded character set but easiest processing identical to UTF-32BE. Fixed to be in big endian byte order (highest significant byte first) with exactly 4 bytes. Byte-order-mark assumed.
 
   * UCS-4LE  
-    Full Unicode range space-wasting but easiest processing identical to UTF-32LE. Fixed to be in little endian byte order (lowest significant byte first) with exactly 4 bytes. Byte-order-mark assumed.
+    Full Unicode range space-wasting coded character set but easiest processing identical to UTF-32LE. Fixed to be in little endian byte order (lowest significant byte first) with exactly 4 bytes. Byte-order-mark assumed.
 
   * UCS-4_OppositeEndian  
-    Full Unicode range space-wasting but easiest processing identical to UTF-32_OppositeEndian. Assumed to be in opposite endian byte order from the platform endianness with exactly 4 bytes. Either with or without byte-order-mark.
+    Full Unicode range space-wasting coded character set but easiest processing identical to UTF-32_OppositeEndian. Assumed to be in opposite endian byte order from the platform endianness with exactly 4 bytes. Either with or without byte-order-mark.
 
   * UTF-EBCDIC  
     Full Unicode range space-preserving transformation format but complicated processing with 1 to 7 bytes similar to UTF-8. Either with or without byte-order-mark (EBCDIC-BOM).
