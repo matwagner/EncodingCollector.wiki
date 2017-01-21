@@ -6,6 +6,8 @@ The only purpose of this project is to get rid of the code page, encoding, chara
 
 To really get rid of the code page, encoding and character set stuff the operating systems shouldn't use character sets like "EUC-JP" or "Windows-1252" any longer. They should switch to Unicode character sets. But this requires either a migration path or the parallel use of two character sets to deal with existing files.
 
+The programming languages should switch to Unicode, too. Most of them can handle Unicode if the programs would use Unicode. But, many programs still use for example C `char` data type which induces the character set of the underlying operating system. So they are not really "Unicode-able" programs.
+
 The alternatives of Unicode are:
 
   * UTF-8  
@@ -36,16 +38,16 @@ The alternatives of Unicode are:
     Full Unicode range space-wasting transformation format but easiest processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 4 bytes. Either with or without byte-order-mark.
 
   * UCS-2  
-     Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 coded character set but easier processing. Assumed to be in platform endian byte order with exactly 2 bytes. No byte-order-mark assumed.
+     Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 transformation format set but easier processing. Assumed to be in platform endian byte order with exactly 2 bytes. No byte-order-mark assumed.
 
   * UCS-2BE  
-    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 coded character set but easier processing. Fixed to be in big endian byte order (high byte first) with exactly 2 bytes. Byte-order-mark assumed.
+    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 transformation format but easier processing. Fixed to be in big endian byte order (high byte first) with exactly 2 bytes. Byte-order-mark assumed.
 
   * UCS-2LE  
-    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 coded character set but easier processing. Fixed to be in little endian byte order (low byte first) with exactly 2 bytes. Byte-order-mark assumed.
+    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 transformation format but easier processing. Fixed to be in little endian byte order (low byte first) with exactly 2 bytes. Byte-order-mark assumed.
 
   * UCS-2_OppositeEndian  
-    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 coded character set but easier processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 2 bytes. Either with or without byte-order-mark.
+    Only basic multilingual plane (BMP) of Unicode more space-consuming than UTF-8 transformation format but easier processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 2 bytes. Either with or without byte-order-mark.
 
   * UCS-4  
     Full Unicode range space-wasting coded character set but easiest processing identical to UTF-32. Assumed to be in platform endian byte order with exactly 4 bytes. Either with or without byte-order-mark.
