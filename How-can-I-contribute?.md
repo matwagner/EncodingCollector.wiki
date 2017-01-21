@@ -13,7 +13,7 @@ Actually, there is nothing to do in functionality of the EncodingCollector. The 
 Save the file and save it again as `Meta.csv`. The last one is being used by the EncodingCollector.
 
   3. Run the EncodingCollector  
-     Start the EncodingCollector as described in [How can I run the EncodingCollector?][How-can-I-run-the-EncodingCollector%3F].
+     Start the EncodingCollector as described in [How can I run the EncodingCollector?][/How-can-I-run-the-EncodingCollector%3F].
 
   4. View the EncodingCollector output  
 Open the `EncodingCollector.html` and check for "red" lines. They indicate an error.
@@ -22,10 +22,10 @@ Open the `EncodingCollector.html` and check for "red" lines. They indicate an er
 If there are conflicts in alias names, you can solve this by editing `Exclusion.csv` in your favourite spreadsheet application. Add an entry there with the concrete alias name in doubt. Go to step 3 again.
 
   6. Run the HTML transformation  
-Start the HTML transformation as described in [How can I run the EncodingCollector?][How-can-I-run-the- EncodingCollector%3F].
+Start the HTML transformation as described in [How can I run the EncodingCollector?][/How-can-I-run-the- EncodingCollector%3F].
 
   7. View the HTML output  
-Open the `CharacterSetDatabase.html` in your favourite internet browser, find and check your entry. Is the meta information alright? Are all the (generated) aliases alright? Do they have references? Note, that each alias must have at least one reference in order to have it output to `CharacterSetDatabase.csv`. See also [How can I read the HTML output?][How-can-I-read-the-HTML-output%3F].
+Open the `CharacterSetDatabase.html` in your favourite internet browser, find and check your entry. Is the meta information alright? Are all the (generated) aliases alright? Do they have references? Note, that each alias must have at least one reference in order to have it output to `CharacterSetDatabase.csv`. See also [How can I read the HTML output?][/How-can-I-read-the-HTML-output%3F].
 
   8. Optionally add more aliases  
 If there are more aliases available that are not automatically generated, add new aliases by editing `Alias.csv`.
