@@ -42,8 +42,8 @@ Otherwise edit `EncodingCollector.local.csv` and `EncodingCollector.remote.csv` 
   
      This produces the output file `CharacterSetDatabase.import.xml` which is the starting point for an import into a relational database management system (RDBMS).
 
-All the shell scripts `Run*`are simple. There exist just to simplify the invokation of the PHP scripts.
+All the shell scripts `Run*`are simple. They exist just to simplify the invokation of the PHP scripts.
 
 `RunEncodingCollector.*` starts the main PHP script `EncodingCollector.php` with one of the two versions of the parameter file.
 
-`RunDatabase2*.*` start the XSL transformation with the PHP script `EncodingProcessor.php` with builtin XSLT processor of PHP. You can use your favourite XSLT processor like Saxon. But, there is no needed because the XSL style sheets are very simple.
+`RunDatabase2*.*` start the XSL transformation using the PHP script `EncodingProcessor.php` with the builtin XSLT processor of PHP. You can use your favourite XSLT processor like Saxon. But, there is no need because the XSL style sheets are very simple.
