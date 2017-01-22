@@ -66,4 +66,4 @@ The alternatives of Unicode are:
 
 Note that Unicode is based on 16 bit. UTF-8 is for compatibility.
 
-The byte order marked are given in increasing addresses.
+The byte order marks are given in single bytes with increasing addresses.
