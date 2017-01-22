@@ -57,14 +57,14 @@ Contains the list of references for this alias.
 The domain can either be ascii iff the latin letters and the digits are located where US-ASCII has them.
 
   17. Type  
-The type specifies the width of a character set. There are only types allowed:  
-  * fixed7 The character set uses only fixed length 7 bit codes.
-  * fixed8 The character set uses only fixed length 8 bit codes.
-  * fixed16 The character set uses only fixed length 16 bit codes.
-  * fixed32 The character set uses only fixed length 32 bit codes.
-  * varing7 The character set uses only varying length 7 bit codes.
-  * varing8 The character set uses only varying length 8 bit codes.
-  * varing16 The character set uses only varying length 16 bit codes.
+The type specifies the width of a character set. There are only the following types allowed:  
+    * fixed7 The character set uses only fixed length 7 bit codes.
+    * fixed8 The character set uses only fixed length 8 bit codes.
+    * fixed16 The character set uses only fixed length 16 bit codes.
+    * fixed32 The character set uses only fixed length 32 bit codes.
+    * varing7 The character set uses only varying length 7 bit codes.
+    * varing8 The character set uses only varying length 8 bit codes.
+    * varing16 The character set uses only varying length 16 bit codes.
 
   18. \#Min  
 Minimum number of bytes used by the character set. Corresponds to Type column.
