@@ -58,7 +58,6 @@ The domain can either be ascii iff the latin letters and the digits are located 
 
   17. Type  
 The type specifies the width of a character set. There are only types allowed:  
-
   * fixed7 The character set uses only fixed length 7 bit codes.
   * fixed8 The character set uses only fixed length 8 bit codes.
   * fixed16 The character set uses only fixed length 16 bit codes.
@@ -67,34 +66,34 @@ The type specifies the width of a character set. There are only types allowed:
   * varing8 The character set uses only varying length 8 bit codes.
   * varing16 The character set uses only varying length 16 bit codes.
 
-  18. #Min  
+  18. \#Min  
 Minimum number of bytes used by the character set. Corresponds to Type column.
 
-  19. #Max  
+  19. \#Max  
 Maximum number of bytes used by the character set. Corresponds to Type column.
 
-  20. Repl.
+  20. Repl.  
 Specifies the replacement character in the character set.
 
-  21. NFC
+  21. NFC  
 Indicates that the characters in the set produces Unicode Normalization From Compatible (NFC).
 
-  22. BIDI
+  22. BIDI  
 Indicates that the character set uses bidirectional codes (see arabic and hebrew).
 
-  23. Functions
-List of converter functions from GNU libiconv.
+  23. Functions  
+List of converter function names from GNU libiconv for the character set.
 
-  24. MIBenum
+  24. MIBenum  
 Contains the Man In Black number for the character set.
 
-  25. PCL5
+  25. PCL5  
 Contains the Hewlett-Packard Printer Control Language code as of version 5.
 
-  26. ISO-IR
+  26. ISO-IR  
 Contains the number of the ISO International Register (ISO-IR) entry for the character set.
 
-  27. Java Library
+  27. Java Library  
 Contains the name of the Oracle Java library which has the converter class for the character set.
 
 Last but not least there is table with the references used. It is self-explaining.
