@@ -25,41 +25,45 @@ The alternatives of Unicode are:
   * UTF-16_OppositeEndian  
     Full Unicode range, more space-consuming than UTF-8 transformation format but easier processing for there is only one surrogate. Assumed to be in opposite endian byte order from the platform endianness with 2 or 4 bytes. Either with or without byte-order-mark.
 
-  * UTF-32  \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UTF-32  \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Full Unicode range, space-wasting transformation format but easiest processing. Assumed to be in platform endian byte order with exactly 4 bytes. Either with or without byte-order-mark.
 
-  * UTF-32BE \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UTF-32BE \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Full Unicode range, space-wasting transformation format but easiest processing. Fixed to be in big endian byte order (highest significant byte first) with exactly 4 bytes. Byte-order-mark assumed. BOM is 0x00 0x00 0xFE 0xFF.
 
-  * UTF-32LE \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UTF-32LE \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Full Unicode range, space-wasting transformation format but easiest processing. Fixed to be in little endian byte order (lowest significant byte first) with exactly 4 bytes. Byte-order-mark assumed. BOM is 0xFF 0xFE 0x00 0x00.
 
-  * UTF-32_OppositeEndian \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UTF-32_OppositeEndian \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Full Unicode range, space-wasting transformation format but easiest processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 4 bytes. Either with or without byte-order-mark.
 
-  * UCS-2 \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UCS-2 \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
      Only basic multilingual plane (BMP) of Unicode, more space-consuming than UTF-8 transformation format set but easier processing. Assumed to be in platform endian byte order with exactly 2 bytes. No byte-order-mark assumed.
 
-  * UCS-2BE \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UCS-2BE \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Only basic multilingual plane (BMP) of Unicode, more space-consuming than UTF-8 transformation format but easier processing. Fixed to be in big endian byte order (high byte first) with exactly 2 bytes. Byte-order-mark assumed. BOM is 0xFE 0xFF.
 
-  * UCS-2LE \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UCS-2LE \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Only basic multilingual plane (BMP) of Unicode, more space-consuming than UTF-8 transformation format but easier processing. Fixed to be in little endian byte order (low byte first) with exactly 2 bytes. Byte-order-mark assumed. BOM is 0xFF 0xFE.
 
-  * UCS-2_OppositeEndian \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UCS-2_OppositeEndian \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Only basic multilingual plane (BMP) of Unicode, more space-consuming than UTF-8 transformation format but easier processing. Assumed to be in opposite endian byte order from the platform endianness with exactly 2 bytes. Either with or without byte-order-mark.
 
-  * UCS-4 \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UCS-4 \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Full Unicode range, space-wasting coded character set but easiest processing identical to UTF-32. Assumed to be in platform endian byte order with exactly 4 bytes. Either with or without byte-order-mark.
 
-  * UCS-4BE \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UCS-4BE \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Full Unicode range, space-wasting coded character set but easiest processing identical to UTF-32BE. Fixed to be in big endian byte order (highest significant byte first) with exactly 4 bytes. Byte-order-mark assumed. BOM is 0x00 0x00 0xFE 0xFF.
 
-  * UCS-4LE \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UCS-4LE \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Full Unicode range, space-wasting coded character set but easiest processing identical to UTF-32LE. Fixed to be in little endian byte order (lowest significant byte first) with exactly 4 bytes. Byte-order-mark assumed. BOM is 0xFF 0xFE 0x00 0x00.
 
-  * UCS-4_OppositeEndian \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=56921)\]  
+  * UCS-4_OppositeEndian \[[Unicode](http://www.unicode.org/versions/latest/)\], \[[ISO 10646](http://www.iso.org/iso/catalogue_detail.htm?csnumber=63182)\]  
     Full Unicode range, space-wasting coded character set but easiest processing identical to UTF-32_OppositeEndian. Assumed to be in opposite endian byte order from the platform endianness with exactly 4 bytes. Either with or without byte-order-mark.
 
-  * UTF-EBCDIC \[[UTR16](http://www.unicode.org/reports/tr16/)\]  
+  * UTF-EBCDIC \[[UTR 16](http://www.unicode.org/reports/tr16/)\]  
     Full Unicode range, space-preserving transformation format but complicated processing with 1 to 7 bytes similar to UTF-8. Either with or without byte-order-mark (EBCDIC-BOM). EBCDIC-BOM is 0xDD 0x73 0x66 0x73
+
+Note that Unicode is based on 16 bit. UTF-8 is for compatibility.
+
+The byte order marked are given in increasing addresses.
